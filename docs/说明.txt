@@ -1,0 +1,13 @@
+
+运行：
+.\venv\Scripts\activate
+python main.py
+
+
+
+打包：
+python -m nuitka --standalone --onefile --windows-console-mode=force --windows-icon-from-ico=app.ico --include-package=src --include-package=selenium --include-package=cv2 --output-dir=dist main.py
+
+
+
+外网IP：100.127.131.6
