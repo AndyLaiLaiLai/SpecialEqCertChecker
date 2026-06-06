@@ -9,6 +9,7 @@ env/
 # IDE
 .idea/
 .vscode/
+.qoder/
 *.swp
 
 # OS
