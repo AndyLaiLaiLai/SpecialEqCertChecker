@@ -28,6 +28,7 @@ files/chromedriver/
 *.dist/
 *.onefile-build/
 cert-checker
+dist/
 
 # Analysis scripts (not part of production)
 analyze_*.py
